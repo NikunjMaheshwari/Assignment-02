@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: #eee;
+}
+
+/* HERO */
+.hero {
+  position: relative;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* CLIPPED BACKGROUND */
+.hero-bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(135deg, #ff7a45, #ff9a76);
+  clip-path: polygon(0 0, 85% 0, 100% 20%, 100% 100%, 0 100%);
+  z-index: 1;
+}
+
+/* NAVBAR */
+.navbar {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  color: white;
+}
+
+.logo {
+  font-size: 22px;
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.buy-btn {
+  background: black;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+}
+
+/* CONTENT */
+.content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px 40px;
+}
+
+/* LEFT */
+.left {
+  width: 50%;
+  color: white;
+}
+
+.left h1 {
+  font-size: 44px;
+  margin-bottom: 20px;
+}
+
+.left p {
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.cta {
+  background: black;
+  color: white;
+  padding: 15px 25px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+}
+
+/* RIGHT */
+.right {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+}
+
+/* DIAMOND IMAGE */
+.diamond {
+  width: 320px;
+  height: 320px;
+  transform: rotate(45deg);
+  overflow: hidden;
+  border: 12px solid white;
+}
+
+.diamond img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: rotate(-45deg) scale(1.4);
+}
