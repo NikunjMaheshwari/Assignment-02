@@ -8,7 +8,7 @@ This project is part of the TuteDude Assignment. It demonstrates CSS clip-path a
 
 ## 🚀 Live Demo
 
-👉 https://your-netlify-link.netlify.app
+👉 https://gleaming-daffodil-33bb0c.netlify.app/
 
 ---
 
