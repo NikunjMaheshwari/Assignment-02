@@ -14,7 +14,7 @@ This project is part of the TuteDude Assignment. It demonstrates CSS clip-path a
 
 ## 📂 GitHub Repository
 
-👉 https://gleaming-daffodil-33bb0c.netlify.app/
+👉 https://github.com/NikunjMaheshwari/Assignment-02
 
 ---
 
